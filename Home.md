@@ -1,0 +1,10 @@
+# Documentation
+
+Follows an overview of the main components for this project:
+1. [HPC Cluster: scripts for data generation, settings](#)
+2. [Data preprocessing: the Dataloader object](#)
+3. [ResNet Auto Encoder](#)
+4. [Time Axial Self Attention + 2D Conv Auto Encoder](#)
+4. [Variational Auto Encoder](#)
+5. [Vector-Quantized Auto Encoder](#)
+6. [Video GPT Auto Encoder](#)
