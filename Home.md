@@ -1,5 +1,7 @@
 # Documentation
 
+This repository is preceded by a data analysis process ([repo](https://github.com/halixness/shallow-water-emulations-data-analysis), [paper](https://github.com/halixness/shallow-water-emulations-data-analysis/blob/master/Docs/calanzone_shallow_water_emulations_eng.pdf)).
+
 Here follows an overview of the main components for this project:
 1. [HPC Cluster: scripts for data generation, settings](#)
 2. [Data preprocessing: the Dataloader object](#)
