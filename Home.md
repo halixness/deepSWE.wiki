@@ -1,6 +1,6 @@
 # Documentation
 
-Follows an overview of the main components for this project:
+Here follows an overview of the main components for this project:
 1. [HPC Cluster: scripts for data generation, settings](#)
 2. [Data preprocessing: the Dataloader object](#)
 3. [ResNet Auto Encoder](#)
