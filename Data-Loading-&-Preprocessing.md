@@ -38,4 +38,13 @@ partizione è descritto come segue:
 * `create_partitions(self)`: genera la lista di partizione descritte dal metodo precedente
 
 ## The `DataLoader` Object 
-Classe per il caricamento in RAM del dataset organizzato 
+Questa classe converte le partizioni logiche di DataPartitions in oggetti numpy contenenti i dati reali. Parametri:
+* `root`: percorso root del dataset (contenente le cartelle per ogni area) 
+* `past_frames`: numero di frames del passato da considerare
+* `future_frames`: numero di frames futuri da generare
+* `input_dim`: dimensione datapoint X (es: (partitions.past_frames, 256, 256, 3))
+* `output_dim`: dimensione datapoint Y (es: partitions.future_frames, 256, 256, 2))
+* `batch_size`
+* `buffer_size`: numero di frames da memorizzare in cache per velocizzare la lettura da disco [(Second Chance Replacement Policy)](http://www.mathcs.emory.edu/~cheung/Courses/355/Syllabus/9-virtual-mem/SC-replace.html)
+* `buffer_memory`: tempo di memoria (n-esima chance)
+* `downsampling`: True/False, per applicare una riduzione 2x con filtro gaussiano 3x3
