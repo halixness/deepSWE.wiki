@@ -56,3 +56,13 @@ Caricamento on-the-fly da disco (con cache, senza caricare tutto il dataset su R
 Caricamento su RAM del dataset (con cache):
 * `get_X()`: restituisce il tensor di datapoints X allineati con gli elementi del tensor Y
 * `get_Y()`: restituisce il tensor di datapoints Y allineati con gli elementi del tensor X
+Per caricare quindi un dataset:
+```
+X = dataset.get_X()
+Y = dataset.get_Y()
+```
+Con le seguenti shapes: 
+* X: `(n_batches, batch_size, past_frames, height, width, channels)`, i canali sono `DEP, VELOCITY, BTM` (VELOCITY è la somma vettoriale delle direzioni VVX e VVY), l'ordine è channel last.
+* Y: `(n_batches, batch_size, future_frames, height, width, channels)`
+
+
