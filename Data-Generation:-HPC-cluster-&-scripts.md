@@ -1,7 +1,15 @@
+
 All'interno della cartella ```scripts``` sono presenti gli script bash per lanciare una simulazione completa.
 
-Avvio simulazione, decode e preprocessing: `sbatch run`
+**Avvio:** `sbatch run`
+
 **Attenzione:** è necessario collocare gli scripts nella stessa cartella in cui sono presenti i file "swegpu" e tutti gli input per la simulazione specifica.
+
+## Requisiti di simulazione
+Attualmente lo script richiede:
+* 16 GB di RAM
+* 1 nodo di calcolo x 1 GPU NVIDIA A100
+* Tempo di simulazione: 24h
 
 ## Fase 1-2: simulazione e decode
 Avviato lo script principale, sarà generata una cartella apposita per la simulazione corrente, "**output_yyyy_mm_dd_hh_ii**", contenente le seguenti sotto-cartelle:
