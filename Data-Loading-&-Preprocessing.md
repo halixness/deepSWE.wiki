@@ -48,3 +48,11 @@ Questa classe converte le partizioni logiche di DataPartitions in oggetti numpy 
 * `buffer_size`: numero di frames da memorizzare in cache per velocizzare la lettura da disco [(Second Chance Replacement Policy)](http://www.mathcs.emory.edu/~cheung/Courses/355/Syllabus/9-virtual-mem/SC-replace.html)
 * `buffer_memory`: tempo di memoria (n-esima chance)
 * `downsampling`: True/False, per applicare una riduzione 2x con filtro gaussiano 3x3
+
+Il DataLoader object ammette i seguenti principali metodi:
+* `__len__()`: numero totale di batches
+Caricamento on-the-fly da disco (con cache, senza caricare tutto il dataset su RAM):
+* `__getitem__(i)`: restituisce l'i-esimo batch
+Caricamento su RAM del dataset (con cache):
+* `get_X()`: restituisce il tensor di datapoints X allineati con gli elementi del tensor Y
+* `get_Y()`: restituisce il tensor di datapoints Y allineati con gli elementi del tensor X
